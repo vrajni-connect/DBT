@@ -194,7 +194,7 @@ COPY hudi-spark3.4-bundle_2.12-0.14.0.jar /opt/spark/jars/
 ---
 
 =============================================================================================================
-AWS EC2 AWS#772413515096 - This cmd can also be used to directly start thrift server with configs
+AWS EC2 AWS#111111111111 - This cmd can also be used to directly start thrift server with configs
 
 ./sbin/start-thriftserver.sh \
  --master local[*] \
@@ -244,3 +244,4 @@ dbt run --target gcp_iceberg
 
 to check conectivity use below command
 dbt debug --target gcp_iceberg
+
