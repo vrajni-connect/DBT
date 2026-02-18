@@ -1,0 +1,30 @@
+dbt_demo:
+  target: dev
+  config:
+    send_anonymous_usage_stats: false
+  outputs:
+    dev:
+      type: spark
+      method: thrift
+      threads: 2
+      schema: default
+      database: default
+      port: 10000
+      host: localhost
+
+    gcp_iceberg:
+      type: spark
+      method: thrift
+      threads: 2
+      schema: iceberg_database
+      database: iceberg_database
+      port: 10000
+      host: localhost
+      storage_format: iceberg
+      catalog: gcp_catalog
+    gcp_catalog:
+      type: hive
+      metastore_uri: thrift://10.102.8.43:9083
+      warehouse: gs://aws-gcp-dbt-demo/Migration/
+      schema: iceberg_database
+      connection_method: thrift

@@ -1,0 +1,19 @@
+dbt_demo:
+  target: dev
+  config:
+    send_anonymous_usage_stats: false
+  outputs:
+    dev:
+      type: spark
+      method: thrift
+      threads: 1
+      schema: default 
+      database: default
+      host: 10.102.6.151
+      user: rajnikantv
+      password: Display@100
+      port: 10000
+  
+     
+
+

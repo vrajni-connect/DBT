@@ -1,0 +1,423 @@
+[0m21:17:34.739470 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9f11918370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9f0fdb28c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9f0fdb2920>]}
+
+
+============================== 21:17:34.742652 | d9ffd393-9d9a-47da-bddd-03d61c138b97 ==============================
+[0m21:17:34.742652 [info ] [MainThread]: Running with dbt=1.8.8
+[0m21:17:34.743278 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'fail_fast': 'False', 'log_path': '/root/pyenv/rmt_thrft_aws_dbt_demo/dbt.log', 'version_check': 'True', 'profiles_dir': '/root/pyenv/rmt_thrft_aws_dbt_demo', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'target_path': 'None', 'invocation_command': 'dbt debug --profile dbt_demo', 'send_anonymous_usage_stats': 'True'}
+[0m21:17:34.751003 [info ] [MainThread]: dbt version: 1.8.8
+[0m21:17:34.751612 [info ] [MainThread]: python version: 3.10.12
+[0m21:17:34.752068 [info ] [MainThread]: python path: /usr/bin/python3
+[0m21:17:34.752605 [info ] [MainThread]: os info: Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.35
+[0m21:17:34.801556 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m21:17:34.802023 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m21:17:34.802364 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m21:17:34.829018 [info ] [MainThread]: Using profiles dir at /root/pyenv/rmt_thrft_aws_dbt_demo
+[0m21:17:34.829562 [info ] [MainThread]: Using profiles.yml file at /root/pyenv/rmt_thrft_aws_dbt_demo/profiles.yml
+[0m21:17:34.830049 [info ] [MainThread]: Using dbt_project.yml file at /root/pyenv/rmt_thrft_aws_dbt_demo/dbt_project.yml
+[0m21:17:34.830392 [info ] [MainThread]: adapter type: spark
+[0m21:17:34.830813 [info ] [MainThread]: adapter version: 1.8.0
+[0m21:17:34.927961 [info ] [MainThread]: Configuration:
+[0m21:17:34.928684 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:17:34.929409 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m21:17:34.929962 [info ] [MainThread]: Required dependencies:
+[0m21:17:34.930538 [debug] [MainThread]: Executing "git --help"
+[0m21:17:34.933159 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:17:34.933529 [debug] [MainThread]: STDERR: "b''"
+[0m21:17:34.933822 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:17:34.934196 [info ] [MainThread]: Connection:
+[0m21:17:34.934737 [info ] [MainThread]:   host: localhost
+[0m21:17:34.935078 [info ] [MainThread]:   port: 10000
+[0m21:17:34.935507 [info ] [MainThread]:   cluster: None
+[0m21:17:34.935961 [info ] [MainThread]:   endpoint: None
+[0m21:17:34.936298 [info ] [MainThread]:   schema: default
+[0m21:17:34.936669 [info ] [MainThread]:   organization: 0
+[0m21:17:34.937524 [info ] [MainThread]: Registered adapter: spark=1.8.0
+[0m21:17:34.939567 [debug] [MainThread]: Acquiring new spark connection 'debug'
+[0m21:17:34.939937 [debug] [MainThread]: Using spark connection "debug"
+[0m21:17:34.940218 [debug] [MainThread]: On debug: select 1 as id
+[0m21:17:34.940470 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:17:34.940854 [debug] [MainThread]: Spark adapter: Error while running:
+select 1 as id
+[0m21:17:34.941176 [debug] [MainThread]: Spark adapter: Database Error
+  failed to connect
+[0m21:17:34.941640 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m21:17:34.942133 [info ] [MainThread]: [31m1 check failed:[0m
+[0m21:17:34.943056 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Runtime Error
+  Database Error
+    failed to connect
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m21:17:34.944626 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_wall_clock_time": 0.25237572, "process_user_time": 1.153685, "process_kernel_time": 0.070224, "process_mem_max_rss": "98116", "process_out_blocks": "16", "command_success": false, "process_in_blocks": "0"}
+[0m21:17:34.945638 [debug] [MainThread]: Command `dbt debug` failed at 21:17:34.945500 after 0.25 seconds
+[0m21:17:34.946267 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m21:17:34.946711 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9f11918370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9f0fdb2980>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9f1124f2b0>]}
+[0m21:17:34.947169 [debug] [MainThread]: Flushing usage events
+[0m21:17:35.073627 [debug] [MainThread]: Error sending anonymous usage statistics. Disabling tracking for this execution. If you wish to permanently disable tracking, see: https://docs.getdbt.com/reference/global-configs#send-anonymous-usage-stats.
+[0m21:17:53.653142 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f5c6bc7c3a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f5c6a162890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f5c6a1628f0>]}
+
+
+============================== 21:17:53.655673 | db65668d-ef77-4469-81d7-5a1dd9b7da52 ==============================
+[0m21:17:53.655673 [info ] [MainThread]: Running with dbt=1.8.8
+[0m21:17:53.656349 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'profiles_dir': '/root/pyenv/rmt_thrft_aws_dbt_demo', 'log_path': '/root/pyenv/rmt_thrft_aws_dbt_demo/dbt.log', 'fail_fast': 'False', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt debug --profile dbt_demo', 'log_format': 'default', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m21:17:53.661788 [info ] [MainThread]: dbt version: 1.8.8
+[0m21:17:53.662262 [info ] [MainThread]: python version: 3.10.12
+[0m21:17:53.662666 [info ] [MainThread]: python path: /usr/bin/python3
+[0m21:17:53.663186 [info ] [MainThread]: os info: Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.35
+[0m21:17:53.708495 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m21:17:53.708955 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m21:17:53.709338 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m21:17:53.737831 [info ] [MainThread]: Using profiles dir at /root/pyenv/rmt_thrft_aws_dbt_demo
+[0m21:17:53.738356 [info ] [MainThread]: Using profiles.yml file at /root/pyenv/rmt_thrft_aws_dbt_demo/profiles.yml
+[0m21:17:53.738965 [info ] [MainThread]: Using dbt_project.yml file at /root/pyenv/rmt_thrft_aws_dbt_demo/dbt_project.yml
+[0m21:17:53.739700 [info ] [MainThread]: adapter type: spark
+[0m21:17:53.740115 [info ] [MainThread]: adapter version: 1.8.0
+[0m21:17:53.819832 [info ] [MainThread]: Configuration:
+[0m21:17:53.820410 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:17:53.820984 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m21:17:53.821407 [info ] [MainThread]: Required dependencies:
+[0m21:17:53.821745 [debug] [MainThread]: Executing "git --help"
+[0m21:17:53.824221 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:17:53.824654 [debug] [MainThread]: STDERR: "b''"
+[0m21:17:53.824921 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:17:53.825252 [info ] [MainThread]: Connection:
+[0m21:17:53.825614 [info ] [MainThread]:   host: localhost
+[0m21:17:53.826069 [info ] [MainThread]:   port: 10000
+[0m21:17:53.826452 [info ] [MainThread]:   cluster: None
+[0m21:17:53.826976 [info ] [MainThread]:   endpoint: None
+[0m21:17:53.827390 [info ] [MainThread]:   schema: default
+[0m21:17:53.827844 [info ] [MainThread]:   organization: 0
+[0m21:17:53.828421 [info ] [MainThread]: Registered adapter: spark=1.8.0
+[0m21:17:53.830239 [debug] [MainThread]: Acquiring new spark connection 'debug'
+[0m21:17:53.830651 [debug] [MainThread]: Using spark connection "debug"
+[0m21:17:53.830928 [debug] [MainThread]: On debug: select 1 as id
+[0m21:17:53.831175 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:17:57.502278 [debug] [MainThread]: Spark adapter: Poll status: 2, query complete
+[0m21:17:57.503841 [debug] [MainThread]: SQL status: OK in 3.672 seconds
+[0m21:17:57.506889 [debug] [MainThread]: On debug: Close
+[0m21:17:58.136722 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m21:17:58.138566 [info ] [MainThread]: [32mAll checks passed![0m
+[0m21:17:58.141175 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 4.528758, "process_user_time": 1.129247, "process_kernel_time": 0.069339, "process_mem_max_rss": "98136", "process_in_blocks": "8", "process_out_blocks": "32"}
+[0m21:17:58.143004 [debug] [MainThread]: Command `dbt debug` succeeded at 21:17:58.142735 after 4.53 seconds
+[0m21:17:58.143957 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m21:17:58.144832 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f5c6bc7c3a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f5c69cfcca0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f5c6a162950>]}
+[0m21:17:58.145669 [debug] [MainThread]: Flushing usage events
+[0m21:17:58.241336 [debug] [MainThread]: Error sending anonymous usage statistics. Disabling tracking for this execution. If you wish to permanently disable tracking, see: https://docs.getdbt.com/reference/global-configs#send-anonymous-usage-stats.
+[0m21:18:10.659106 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2544140370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f254261e110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f254261e0b0>]}
+
+
+============================== 21:18:10.662238 | 68dc6422-de5c-4d3c-b0ca-e71538502317 ==============================
+[0m21:18:10.662238 [info ] [MainThread]: Running with dbt=1.8.8
+[0m21:18:10.663177 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'True', 'fail_fast': 'False', 'log_path': '/root/pyenv/rmt_thrft_aws_dbt_demo/dbt.log', 'version_check': 'True', 'profiles_dir': '/root/pyenv/rmt_thrft_aws_dbt_demo', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'log_format': 'default', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'target_path': 'None', 'invocation_command': 'dbt run --debug', 'send_anonymous_usage_stats': 'True'}
+[0m21:18:10.715173 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m21:18:10.716671 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m21:18:10.718343 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m21:18:10.855534 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '68dc6422-de5c-4d3c-b0ca-e71538502317', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2542122b00>]}
+[0m21:18:10.910562 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '68dc6422-de5c-4d3c-b0ca-e71538502317', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2542a1b970>]}
+[0m21:18:10.912017 [info ] [MainThread]: Registered adapter: spark=1.8.0
+[0m21:18:10.925467 [debug] [MainThread]: checksum: ec53e341a936509427e16df1c646386a84befec52c1957e3f4359fbc36fc93f5, vars: {}, profile: , target: , version: 1.8.8
+[0m21:18:11.048220 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m21:18:11.048999 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m21:18:11.058108 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.core
+[0m21:18:11.081028 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '68dc6422-de5c-4d3c-b0ca-e71538502317', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2541d4d9c0>]}
+[0m21:18:11.163674 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '68dc6422-de5c-4d3c-b0ca-e71538502317', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2541cf8ee0>]}
+[0m21:18:11.164688 [info ] [MainThread]: Found 2 models, 464 macros
+[0m21:18:11.165335 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '68dc6422-de5c-4d3c-b0ca-e71538502317', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2541cf9120>]}
+[0m21:18:11.167050 [info ] [MainThread]: 
+[0m21:18:11.167760 [debug] [MainThread]: Acquiring new spark connection 'master'
+[0m21:18:11.174403 [debug] [ThreadPool]: Acquiring new spark connection 'list_schemas'
+[0m21:18:11.185727 [debug] [ThreadPool]: Using spark connection "list_schemas"
+[0m21:18:11.186303 [debug] [ThreadPool]: On list_schemas: /* {"app": "dbt", "dbt_version": "1.8.8", "profile_name": "dbt_demo", "target_name": "dev", "connection_name": "list_schemas"} */
+
+    show databases
+  
+[0m21:18:11.186878 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:18:13.094142 [debug] [ThreadPool]: Spark adapter: Poll status: 2, query complete
+[0m21:18:13.094788 [debug] [ThreadPool]: SQL status: OK in 1.908 seconds
+[0m21:18:13.911886 [debug] [ThreadPool]: On list_schemas: Close
+[0m21:18:14.524914 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_schemas, now list_None_default)
+[0m21:18:14.530907 [debug] [ThreadPool]: Spark adapter: NotImplemented: add_begin_query
+[0m21:18:14.531434 [debug] [ThreadPool]: Using spark connection "list_None_default"
+[0m21:18:14.532000 [debug] [ThreadPool]: On list_None_default: /* {"app": "dbt", "dbt_version": "1.8.8", "profile_name": "dbt_demo", "target_name": "dev", "connection_name": "list_None_default"} */
+show table extended in default like '*'
+  
+[0m21:18:14.532422 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m21:18:17.290106 [debug] [ThreadPool]: Spark adapter: Poll status: 2, query complete
+[0m21:18:17.291899 [debug] [ThreadPool]: SQL status: OK in 2.759 seconds
+[0m21:18:17.815650 [debug] [ThreadPool]: On list_None_default: ROLLBACK
+[0m21:18:17.817499 [debug] [ThreadPool]: Spark adapter: NotImplemented: rollback
+[0m21:18:17.819301 [debug] [ThreadPool]: On list_None_default: Close
+[0m21:18:18.417722 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '68dc6422-de5c-4d3c-b0ca-e71538502317', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f25423e30d0>]}
+[0m21:18:18.419040 [debug] [MainThread]: Spark adapter: NotImplemented: add_begin_query
+[0m21:18:18.419981 [debug] [MainThread]: Spark adapter: NotImplemented: commit
+[0m21:18:18.421050 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m21:18:18.421626 [info ] [MainThread]: 
+[0m21:18:18.434258 [debug] [Thread-1 (]: Began running node model.dbt_demo.dime_date
+[0m21:18:18.435108 [info ] [Thread-1 (]: 1 of 2 START sql table model default.dime_date ................................. [RUN]
+[0m21:18:18.435774 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_None_default, now model.dbt_demo.dime_date)
+[0m21:18:18.436341 [debug] [Thread-1 (]: Began compiling node model.dbt_demo.dime_date
+[0m21:18:18.444217 [debug] [Thread-1 (]: Writing injected SQL for node "model.dbt_demo.dime_date"
+[0m21:18:18.445660 [debug] [Thread-1 (]: Began executing node model.dbt_demo.dime_date
+[0m21:18:18.465574 [debug] [Thread-1 (]: Using spark connection "model.dbt_demo.dime_date"
+[0m21:18:18.466355 [debug] [Thread-1 (]: On model.dbt_demo.dime_date: /* {"app": "dbt", "dbt_version": "1.8.8", "profile_name": "dbt_demo", "target_name": "dev", "node_id": "model.dbt_demo.dime_date"} */
+drop table if exists default.dime_date
+[0m21:18:18.466951 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:18:20.874762 [debug] [Thread-1 (]: Spark adapter: Poll status: 2, query complete
+[0m21:18:20.877393 [debug] [Thread-1 (]: SQL status: OK in 2.410 seconds
+[0m21:18:20.918262 [debug] [Thread-1 (]: Writing runtime sql for node "model.dbt_demo.dime_date"
+[0m21:18:20.919293 [debug] [Thread-1 (]: Spark adapter: NotImplemented: add_begin_query
+[0m21:18:20.919912 [debug] [Thread-1 (]: Using spark connection "model.dbt_demo.dime_date"
+[0m21:18:20.920446 [debug] [Thread-1 (]: On model.dbt_demo.dime_date: /* {"app": "dbt", "dbt_version": "1.8.8", "profile_name": "dbt_demo", "target_name": "dev", "node_id": "model.dbt_demo.dime_date"} */
+
+  
+    
+        create table default.dime_date
+      
+      
+    using hudi
+      
+    options (hoodie.datasource.hive_sync.enable "true" , hoodie.datasource.hive_sync.use_glue "true" , hoodie.datasource.write.recordkey.field "id" , hoodie.datasource.write.precombine.field "id" , hoodie.datasource.hive_sync.database "default" , hoodie.datasource.hive_sync.sync_as_data_source_table "true" , hoodie.datasource.write.partitionpath.field "year" , hoodie.datasource.hive_sync.partition_fields "year" , hoodie.datasource.write.table.type "COPY_ON_WRITE" , hoodie.datasource.hive_sync.table "dime_date" , hoodie.datasource.hive_sync.partition_extractor_class "org.apache.hudi.hive.MultiPartKeysValueExtractor" , hoodie.table.name "date_dim" 
+    )
+      
+      
+      
+      
+      
+
+      as
+      
+
+SELECT
+    date(d) AS id,
+    d AS full_date,
+    EXTRACT (YEAR FROM d) AS YEAR,
+    EXTRACT (WEEK FROM d) AS year_week,
+    EXTRACT (DAY FROM d) AS year_day,
+    EXTRACT (YEAR FROM d) AS fiscal_year,
+    EXTRACT (QUARTER FROM d) AS fiscal_qtr,
+    EXTRACT (MONTH FROM d) AS MONTH,
+    date_format(d, 'MMMM') AS month_name,
+    EXTRACT (DOW FROM d) AS week_day,
+    date_format(d, 'EEEE') AS day_name,
+    (CASE WHEN date_format(d, 'EEEE') NOT IN ('Sunday', 'Saturday') THEN 0 ELSE 1 END) AS day_is_weekday
+FROM (SELECT EXPLODE(months) AS d FROM (SELECT SEQUENCE(TO_DATE('2000-01-01'), TO_DATE('2023-01-01'), INTERVAL 1 DAY) AS months))
+  
+[0m21:18:26.813900 [debug] [Thread-1 (]: Spark adapter: Poll status: 1, sleeping
+[0m21:18:32.140032 [debug] [Thread-1 (]: Spark adapter: Poll status: 1, sleeping
+[0m21:18:36.338399 [debug] [Thread-1 (]: Spark adapter: Poll status: 2, query complete
+[0m21:18:36.339953 [debug] [Thread-1 (]: SQL status: OK in 15.419 seconds
+[0m21:18:36.362284 [debug] [Thread-1 (]: On model.dbt_demo.dime_date: ROLLBACK
+[0m21:18:36.363026 [debug] [Thread-1 (]: Spark adapter: NotImplemented: rollback
+[0m21:18:36.363608 [debug] [Thread-1 (]: On model.dbt_demo.dime_date: Close
+[0m21:18:36.857189 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '68dc6422-de5c-4d3c-b0ca-e71538502317', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f25423e30d0>]}
+[0m21:18:36.860324 [info ] [Thread-1 (]: 1 of 2 OK created sql table model default.dime_date ............................ [[32mOK[0m in 18.42s]
+[0m21:18:36.865720 [debug] [Thread-1 (]: Finished running node model.dbt_demo.dime_date
+[0m21:18:36.867105 [debug] [Thread-1 (]: Began running node model.dbt_demo.updated_dime_date
+[0m21:18:36.868554 [info ] [Thread-1 (]: 2 of 2 START sql table model default.updated_dime_date ......................... [RUN]
+[0m21:18:36.869206 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.dbt_demo.dime_date, now model.dbt_demo.updated_dime_date)
+[0m21:18:36.869714 [debug] [Thread-1 (]: Began compiling node model.dbt_demo.updated_dime_date
+[0m21:18:36.874057 [debug] [Thread-1 (]: Writing injected SQL for node "model.dbt_demo.updated_dime_date"
+[0m21:18:36.874841 [debug] [Thread-1 (]: Began executing node model.dbt_demo.updated_dime_date
+[0m21:18:36.881502 [debug] [Thread-1 (]: Using spark connection "model.dbt_demo.updated_dime_date"
+[0m21:18:36.882779 [debug] [Thread-1 (]: On model.dbt_demo.updated_dime_date: /* {"app": "dbt", "dbt_version": "1.8.8", "profile_name": "dbt_demo", "target_name": "dev", "node_id": "model.dbt_demo.updated_dime_date"} */
+drop table if exists default.updated_dime_date
+[0m21:18:36.884395 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:18:39.409489 [debug] [Thread-1 (]: Spark adapter: Poll status: 2, query complete
+[0m21:18:39.410292 [debug] [Thread-1 (]: SQL status: OK in 2.526 seconds
+[0m21:18:39.413251 [debug] [Thread-1 (]: Writing runtime sql for node "model.dbt_demo.updated_dime_date"
+[0m21:18:39.414629 [debug] [Thread-1 (]: Spark adapter: NotImplemented: add_begin_query
+[0m21:18:39.415365 [debug] [Thread-1 (]: Using spark connection "model.dbt_demo.updated_dime_date"
+[0m21:18:39.416133 [debug] [Thread-1 (]: On model.dbt_demo.updated_dime_date: /* {"app": "dbt", "dbt_version": "1.8.8", "profile_name": "dbt_demo", "target_name": "dev", "node_id": "model.dbt_demo.updated_dime_date"} */
+
+  
+    
+        create table default.updated_dime_date
+      
+      
+    using hudi
+      
+    options (hoodie.datasource.write.recordkey.field "id" , hoodie.datasource.write.precombine.field "id" , hoodie.datasource.hive_sync.use_glue "true" , hoodie.datasource.hive_sync.partition_fields "year" , hoodie.datasource.write.table.type "COPY_ON_WRITE" , hoodie.datasource.hive_sync.table "updated_date_dim" , hoodie.table.name "updated_date_dim" , hoodie.datasource.hive_sync.enable "true" , hoodie.datasource.hive_sync.partition_extractor_class "org.apache.hudi.hive.MultiPartKeysValueExtractor" , hoodie.datasource.write.partitionpath.field "year" , hoodie.datasource.hive_sync.database "default" , hoodie.datasource.hive_sync.sync_as_data_source_table "true" 
+    )
+      
+      
+      
+      
+      
+
+      as
+      
+
+
+SELECT
+    date(d) AS id,
+    d AS full_date,
+    CAST(EXTRACT(YEAR FROM d) AS STRING) AS year,
+    EXTRACT (WEEK FROM d) AS year_week,
+    EXTRACT (DAY FROM d) AS year_day,
+    EXTRACT (YEAR FROM d) AS fiscal_year,
+    EXTRACT (QUARTER FROM d) AS fiscal_qtr,
+    EXTRACT (MONTH FROM d) AS MONTH,
+    date_format(d, 'MMMM') AS month_name,
+    EXTRACT (DOW FROM d) AS week_day,
+    date_format(d, 'EEEE') AS day_name,
+    (CASE WHEN date_format(d, 'EEEE') NOT IN ('Sunday', 'Saturday') THEN 0 ELSE 1 END) AS day_is_weekday
+FROM (SELECT EXPLODE(months) AS d FROM (SELECT SEQUENCE(TO_DATE('2000-01-01'), TO_DATE('2023-01-01'), INTERVAL 1 DAY) AS months))
+  
+[0m21:18:45.243499 [debug] [Thread-1 (]: Spark adapter: Poll status: 1, sleeping
+[0m21:18:45.461505 [debug] [Thread-1 (]: Spark adapter: Poll status: 2, query complete
+[0m21:18:45.463478 [debug] [Thread-1 (]: SQL status: OK in 6.046 seconds
+[0m21:18:45.467458 [debug] [Thread-1 (]: On model.dbt_demo.updated_dime_date: ROLLBACK
+[0m21:18:45.468386 [debug] [Thread-1 (]: Spark adapter: NotImplemented: rollback
+[0m21:18:45.469436 [debug] [Thread-1 (]: On model.dbt_demo.updated_dime_date: Close
+[0m21:18:45.965890 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '68dc6422-de5c-4d3c-b0ca-e71538502317', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2541d72470>]}
+[0m21:18:45.968607 [info ] [Thread-1 (]: 2 of 2 OK created sql table model default.updated_dime_date .................... [[32mOK[0m in 9.10s]
+[0m21:18:45.970841 [debug] [Thread-1 (]: Finished running node model.dbt_demo.updated_dime_date
+[0m21:18:45.974377 [debug] [MainThread]: On master: ROLLBACK
+[0m21:18:45.975864 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:18:47.614572 [debug] [MainThread]: Spark adapter: NotImplemented: rollback
+[0m21:18:47.615261 [debug] [MainThread]: Spark adapter: NotImplemented: add_begin_query
+[0m21:18:47.615854 [debug] [MainThread]: Spark adapter: NotImplemented: commit
+[0m21:18:47.616277 [debug] [MainThread]: On master: ROLLBACK
+[0m21:18:47.616748 [debug] [MainThread]: Spark adapter: NotImplemented: rollback
+[0m21:18:47.617171 [debug] [MainThread]: On master: Close
+[0m21:18:48.118669 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:18:48.120207 [debug] [MainThread]: Connection 'model.dbt_demo.updated_dime_date' was properly closed.
+[0m21:18:48.122007 [info ] [MainThread]: 
+[0m21:18:48.123387 [info ] [MainThread]: Finished running 2 table models in 0 hours 0 minutes and 36.95 seconds (36.95s).
+[0m21:18:48.125276 [debug] [MainThread]: Command end result
+[0m21:18:48.202767 [info ] [MainThread]: 
+[0m21:18:48.203336 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m21:18:48.203788 [info ] [MainThread]: 
+[0m21:18:48.204159 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 TOTAL=2
+[0m21:18:48.205190 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 37.586773, "process_user_time": 1.791823, "process_kernel_time": 0.140142, "process_mem_max_rss": "106220", "process_in_blocks": "2312", "process_out_blocks": "1936"}
+[0m21:18:48.206030 [debug] [MainThread]: Command `dbt run` succeeded at 21:18:48.205825 after 37.59 seconds
+[0m21:18:48.206626 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2544140370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2543a90640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f2541cfc490>]}
+[0m21:18:48.207172 [debug] [MainThread]: Flushing usage events
+[0m21:18:48.330816 [debug] [MainThread]: Error sending anonymous usage statistics. Disabling tracking for this execution. If you wish to permanently disable tracking, see: https://docs.getdbt.com/reference/global-configs#send-anonymous-usage-stats.
+[0m21:30:08.965110 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ee53b83d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ee393a1a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ee393a140>]}
+
+
+============================== 21:30:08.967619 | 35c8e411-ff05-48b9-a7d4-db194ef77772 ==============================
+[0m21:30:08.967619 [info ] [MainThread]: Running with dbt=1.8.8
+[0m21:30:08.968398 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'profiles_dir': '/root/pyenv/rmt_thrft_aws_dbt_demo', 'log_path': '/root/pyenv/rmt_thrft_aws_dbt_demo/dbt.log', 'debug': 'True', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'False', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'introspect': 'True', 'log_format': 'default', 'target_path': 'None', 'invocation_command': 'dbt run -m load_4rm_hoodie --debug', 'send_anonymous_usage_stats': 'True'}
+[0m21:30:09.026810 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m21:30:09.027481 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m21:30:09.028066 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m21:30:09.146681 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '35c8e411-ff05-48b9-a7d4-db194ef77772', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ee343f520>]}
+[0m21:30:09.194661 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '35c8e411-ff05-48b9-a7d4-db194ef77772', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ee4707e20>]}
+[0m21:30:09.195456 [info ] [MainThread]: Registered adapter: spark=1.8.0
+[0m21:30:09.205376 [debug] [MainThread]: checksum: ec53e341a936509427e16df1c646386a84befec52c1957e3f4359fbc36fc93f5, vars: {}, profile: , target: , version: 1.8.8
+[0m21:30:09.290784 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 2 files added, 0 files changed.
+[0m21:30:09.291426 [debug] [MainThread]: Partial parsing: added file: dbt_demo://models/core/load_4rm_hoodie.sql
+[0m21:30:09.292089 [debug] [MainThread]: Partial parsing: added file: dbt_demo://models/core/source.yml
+[0m21:30:09.584087 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.core
+[0m21:30:09.595072 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '35c8e411-ff05-48b9-a7d4-db194ef77772', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ee1ebfe50>]}
+[0m21:30:09.732245 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '35c8e411-ff05-48b9-a7d4-db194ef77772', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ee1dda080>]}
+[0m21:30:09.733193 [info ] [MainThread]: Found 3 models, 2 sources, 464 macros
+[0m21:30:09.733755 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '35c8e411-ff05-48b9-a7d4-db194ef77772', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ee1ddae00>]}
+[0m21:30:09.735608 [info ] [MainThread]: 
+[0m21:30:09.736395 [debug] [MainThread]: Acquiring new spark connection 'master'
+[0m21:30:09.737429 [debug] [ThreadPool]: Acquiring new spark connection 'list_schemas'
+[0m21:30:09.745830 [debug] [ThreadPool]: Using spark connection "list_schemas"
+[0m21:30:09.746374 [debug] [ThreadPool]: On list_schemas: /* {"app": "dbt", "dbt_version": "1.8.8", "profile_name": "dbt_demo", "target_name": "dev", "connection_name": "list_schemas"} */
+
+    show databases
+  
+[0m21:30:09.746742 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:30:11.426819 [debug] [ThreadPool]: Spark adapter: Poll status: 2, query complete
+[0m21:30:11.428649 [debug] [ThreadPool]: SQL status: OK in 1.682 seconds
+[0m21:30:12.235250 [debug] [ThreadPool]: On list_schemas: Close
+[0m21:30:12.852645 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_schemas, now list_None_default)
+[0m21:30:12.859887 [debug] [ThreadPool]: Spark adapter: NotImplemented: add_begin_query
+[0m21:30:12.860471 [debug] [ThreadPool]: Using spark connection "list_None_default"
+[0m21:30:12.860899 [debug] [ThreadPool]: On list_None_default: /* {"app": "dbt", "dbt_version": "1.8.8", "profile_name": "dbt_demo", "target_name": "dev", "connection_name": "list_None_default"} */
+show table extended in default like '*'
+  
+[0m21:30:12.861277 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m21:30:15.294439 [debug] [ThreadPool]: Spark adapter: Poll status: 2, query complete
+[0m21:30:15.295986 [debug] [ThreadPool]: SQL status: OK in 2.435 seconds
+[0m21:30:16.833622 [debug] [ThreadPool]: On list_None_default: ROLLBACK
+[0m21:30:16.835527 [debug] [ThreadPool]: Spark adapter: NotImplemented: rollback
+[0m21:30:16.836894 [debug] [ThreadPool]: On list_None_default: Close
+[0m21:30:17.754979 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '35c8e411-ff05-48b9-a7d4-db194ef77772', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ee5613970>]}
+[0m21:30:17.756656 [debug] [MainThread]: Spark adapter: NotImplemented: add_begin_query
+[0m21:30:17.757876 [debug] [MainThread]: Spark adapter: NotImplemented: commit
+[0m21:30:17.758883 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m21:30:17.759595 [info ] [MainThread]: 
+[0m21:30:17.764353 [debug] [Thread-1 (]: Began running node model.dbt_demo.load_4rm_hoodie
+[0m21:30:17.765428 [info ] [Thread-1 (]: 1 of 1 START sql table model default.load_4rm_hoodie ........................... [RUN]
+[0m21:30:17.766202 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_None_default, now model.dbt_demo.load_4rm_hoodie)
+[0m21:30:17.766803 [debug] [Thread-1 (]: Began compiling node model.dbt_demo.load_4rm_hoodie
+[0m21:30:17.775860 [debug] [Thread-1 (]: Writing injected SQL for node "model.dbt_demo.load_4rm_hoodie"
+[0m21:30:17.776859 [debug] [Thread-1 (]: Began executing node model.dbt_demo.load_4rm_hoodie
+[0m21:30:17.796406 [debug] [Thread-1 (]: Using spark connection "model.dbt_demo.load_4rm_hoodie"
+[0m21:30:17.797727 [debug] [Thread-1 (]: On model.dbt_demo.load_4rm_hoodie: /* {"app": "dbt", "dbt_version": "1.8.8", "profile_name": "dbt_demo", "target_name": "dev", "node_id": "model.dbt_demo.load_4rm_hoodie"} */
+drop table if exists default.load_4rm_hoodie
+[0m21:30:17.798593 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:30:20.427969 [debug] [Thread-1 (]: Spark adapter: Poll status: 2, query complete
+[0m21:30:20.428806 [debug] [Thread-1 (]: SQL status: OK in 2.630 seconds
+[0m21:30:20.462144 [debug] [Thread-1 (]: Writing runtime sql for node "model.dbt_demo.load_4rm_hoodie"
+[0m21:30:20.463722 [debug] [Thread-1 (]: Spark adapter: NotImplemented: add_begin_query
+[0m21:30:20.464432 [debug] [Thread-1 (]: Using spark connection "model.dbt_demo.load_4rm_hoodie"
+[0m21:30:20.465112 [debug] [Thread-1 (]: On model.dbt_demo.load_4rm_hoodie: /* {"app": "dbt", "dbt_version": "1.8.8", "profile_name": "dbt_demo", "target_name": "dev", "node_id": "model.dbt_demo.load_4rm_hoodie"} */
+
+  
+    
+        create table default.load_4rm_hoodie
+      
+      
+      
+      
+      
+      
+      
+      
+
+      as
+      
+
+SELECT * FROM default.dime_date
+  
+[0m21:30:21.748367 [debug] [Thread-1 (]: Spark adapter: Poll status: 2, query complete
+[0m21:30:21.750492 [debug] [Thread-1 (]: SQL status: OK in 1.285 seconds
+[0m21:30:21.785767 [debug] [Thread-1 (]: On model.dbt_demo.load_4rm_hoodie: ROLLBACK
+[0m21:30:21.786650 [debug] [Thread-1 (]: Spark adapter: NotImplemented: rollback
+[0m21:30:21.787436 [debug] [Thread-1 (]: On model.dbt_demo.load_4rm_hoodie: Close
+[0m21:30:22.363550 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '35c8e411-ff05-48b9-a7d4-db194ef77772', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ee6102e00>]}
+[0m21:30:22.365137 [info ] [Thread-1 (]: 1 of 1 OK created sql table model default.load_4rm_hoodie ...................... [[32mOK[0m in 4.60s]
+[0m21:30:22.366306 [debug] [Thread-1 (]: Finished running node model.dbt_demo.load_4rm_hoodie
+[0m21:30:22.368941 [debug] [MainThread]: On master: ROLLBACK
+[0m21:30:22.378707 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:30:23.998691 [debug] [MainThread]: Spark adapter: NotImplemented: rollback
+[0m21:30:23.999465 [debug] [MainThread]: Spark adapter: NotImplemented: add_begin_query
+[0m21:30:24.000187 [debug] [MainThread]: Spark adapter: NotImplemented: commit
+[0m21:30:24.000686 [debug] [MainThread]: On master: ROLLBACK
+[0m21:30:24.001225 [debug] [MainThread]: Spark adapter: NotImplemented: rollback
+[0m21:30:24.001780 [debug] [MainThread]: On master: Close
+[0m21:30:24.223496 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:30:24.224668 [debug] [MainThread]: Connection 'model.dbt_demo.load_4rm_hoodie' was properly closed.
+[0m21:30:24.225522 [info ] [MainThread]: 
+[0m21:30:24.226352 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 14.49 seconds (14.49s).
+[0m21:30:24.227104 [debug] [MainThread]: Command end result
+[0m21:30:24.263258 [info ] [MainThread]: 
+[0m21:30:24.264035 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m21:30:24.264488 [info ] [MainThread]: 
+[0m21:30:24.264957 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[0m21:30:24.265906 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 15.33934, "process_user_time": 1.946415, "process_kernel_time": 0.169687, "process_mem_max_rss": "110436", "process_in_blocks": "480", "process_out_blocks": "2832"}
+[0m21:30:24.266546 [debug] [MainThread]: Command `dbt run` succeeded at 21:30:24.266445 after 15.34 seconds
+[0m21:30:24.267009 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ee53b83d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ee343eef0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ee343e320>]}
+[0m21:30:24.267496 [debug] [MainThread]: Flushing usage events
+[0m21:30:24.356635 [debug] [MainThread]: Error sending anonymous usage statistics. Disabling tracking for this execution. If you wish to permanently disable tracking, see: https://docs.getdbt.com/reference/global-configs#send-anonymous-usage-stats.

@@ -1,0 +1,7 @@
+version: 2
+sources:
+  - name: data_source
+    schema: iceberg_database
+    tables:
+      - name: Test_Date_runtime
+      - name: Test_model_1
